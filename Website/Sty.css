@@ -1,0 +1,117 @@
+/* Make dropdown/accordion menu look like normal menu on mobile */
+@media (max-width: 768px) {
+	.navbar .dropdown-toggle, nav .dropdown-toggle, .sidebar .dropdown-toggle, .menu .dropdown-toggle {
+		background: #181f2a !important;
+		color: #fff !important;
+		border: 1px solid #232b39 !important;
+		border-radius: 10px !important;
+		width: 100%;
+		text-align: left;
+		font-size: 15px !important;
+		padding: 8px 12px !important;
+		margin-bottom: 8px;
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		box-sizing: border-box;
+		box-shadow: none;
+	}
+	.navbar .dropdown-toggle svg, .navbar .dropdown-toggle i, 
+	nav .dropdown-toggle svg, nav .dropdown-toggle i, 
+	.sidebar .dropdown-toggle svg, .sidebar .dropdown-toggle i, 
+	.menu .dropdown-toggle svg, .menu .dropdown-toggle i {
+		margin-right: 8px;
+		font-size: 16px;
+	}
+	/* Remove extra border-radius for first/last child if needed */
+	.navbar .dropdown-toggle:first-child, nav .dropdown-toggle:first-child, .sidebar .dropdown-toggle:first-child, .menu .dropdown-toggle:first-child {
+		border-radius: 10px !important;
+	}
+}
+/* Compact mobile menu styles */
+@media (max-width: 768px) {
+	.navbar, nav, .sidebar, .menu {
+		background: #181f2a !important;
+		border-radius: 10px !important;
+		padding: 10px 0 0 0 !important;
+		margin: 0 !important;
+		box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+	}
+	.navbar *, nav *, .sidebar *, .menu * {
+		font-size: 15px !important;
+		padding: 8px 12px !important;
+		margin: 0 !important;
+		border-radius: 6px !important;
+		box-sizing: border-box;
+	}
+	.navbar button, nav button, .sidebar button, .menu button {
+		font-size: 15px !important;
+		padding: 8px 12px !important;
+		border-radius: 6px !important;
+		width: 100%;
+		background: #232b39;
+		color: #fff;
+		border: none;
+		margin-bottom: 6px;
+	}
+	.navbar .active, nav .active, .sidebar .active, .menu .active {
+		background: #232b39 !important;
+		color: #fff !important;
+	}
+	.navbar .dropdown, nav .dropdown, .sidebar .dropdown, .menu .dropdown {
+		padding-left: 18px !important;
+	}
+	.navbar .menu-toggle, nav .menu-toggle, .sidebar .menu-toggle, .menu .menu-toggle {
+		font-size: 22px !important;
+		padding: 8px 12px !important;
+		background: none;
+		border: none;
+		color: #fff;
+		float: right;
+	}
+}
+
+body, html, * {
+	font-family: 'Noto Sans Thai', sans-serif !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+	body {
+		font-size: 16px;
+		padding: 0 5px;
+	}
+	.container, .content, .main, .wrapper {
+		width: 100% !important;
+		padding: 0 !important;
+		margin: 0 !important;
+		box-sizing: border-box;
+	}
+	nav, .navbar {
+		flex-direction: column !important;
+		align-items: flex-start !important;
+	}
+	table {
+		font-size: 14px;
+		width: 100% !important;
+		overflow-x: auto;
+		display: block;
+	}
+	th, td {
+		padding: 6px 4px;
+	}
+	input, button, select, textarea {
+		font-size: 16px;
+		width: 100%;
+		box-sizing: border-box;
+	}
+	img {
+		max-width: 100%;
+		height: auto;
+	}
+	.btn, button {
+		padding: 10px 0;
+		width: 100%;
+		font-size: 16px;
+	}
+}
